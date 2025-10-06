@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Добавить вакансию</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+</head>
+<body>
+  <div class="container">
+    <div class="app-header">
+      <div class="app-title"><span class="emoji">➕</span> Добавление новой вакансии</div>
+      <div class="actions">
+        <a class="btn secondary" href="index.php">← К списку</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <form action="process.php" method="POST" class="form" novalidate>
+        <div class="field">
+          <label for="company_name">Название компании</label>
+          <input class="input" id="company_name" name="company_name" type="text" required minlength="2" maxlength="120" placeholder="ООО Пример">
+          <div class="help">Мин. 2 символа</div>
+        </div>
+
+        <div class="field">
+          <label for="open_position">Открытая должность</label>
+          <input class="input" id="open_position" name="open_position" type="text" required minlength="2" maxlength="120" placeholder="Backend разработчик">
+        </div>
+
+        <div class="field">
+          <label for="job_description">Описание вакансии</label>
+          <textarea class="textarea" id="job_description" name="job_description" required minlength="10" maxlength="5000" placeholder="Короткое описание обязанностей и требований..."></textarea>
+          <div class="help">Минимум 10 символов</div>
+        </div>
+
+        <div class="field">
+          <label for="hr_contact">Контакт HR</label>
+          <input class="input" id="hr_contact" name="hr_contact" type="text" required minlength="3" maxlength="120" placeholder="hr@example.com или @telegram">
+          <div class="help">Email, телефон или ник</div>
+        </div>
+
+        <div class="actions-bar">
+          <button class="btn full" type="submit">Сохранить вакансию</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
